@@ -1,0 +1,14 @@
+services:
+  google-monitor:
+    build: .
+    image: web-monitor:latest
+    restart: always
+    environment:
+      - SITE_URL=https://google.com
+
+  facebook-monitor:
+    build: .
+    image: web-monitor:latest
+    restart: always
+    environment:
+      - SITE_URL=https://facebook.com
